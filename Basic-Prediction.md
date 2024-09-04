@@ -25,6 +25,6 @@ The tests were limited to the following YOLOv8 models:
 
 ## Basic Scripts
 There are three basic scripts in this section. These scripts were adapted from the Ultralytics starter code for _predict.py_:
-- [demo_results_01.py]()
-- [demo_results_02.py]()
-- [demo_results_03.py]()
+- [demo_results_01.py](https://github.com/baqwas/yolov8/wiki/demo_results_01.py)
+- [demo_results_02.py](https://github.com/baqwas/yolov8/wiki/demo_results_02.py)
+- [demo_results_03.py](https://github.com/baqwas/yolov8/wiki/demo_results_03.py)
