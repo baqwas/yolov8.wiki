@@ -1,1 +1,31 @@
-1
+# Introduction
+This script:
+- processes **specified** files in a specified folder
+- permits access to key models
+
+# Preparation Steps
+* Assign the name of the folder to a script variable, _sub_folder_
+* Specify the names of the image files to be processed as list elements to a script variable, _images_
+* Assign an index value to a model using a script variable, _selection_
+* The models are named in a script variable, _pretrained_
+
+Only file names listed in the script will be processed for object detection as images. These files are assumed to reside in a common folder which must be specified in the script too.
+
+# Processing
+* As a sanity check, validate that the image files exist; even if one file is missing, then further processing does not occur
+* Inform the YOLO library on the chosen model
+* Instantiate a **results** object with the list of images
+* Iterate through the results generator for the following properties:
+|----------|-------------|
+| Property | Description |
+|----------|-------------|
+| boxes | Boxes object for bounding box outputs |
+| masks | Masks object for segmentation masks outputs |
+| keypoints | Keypoints object for pose outputs |
+| probs | Probs object for classification outputs |
+| obb | Oriented boxes object for OBB outputs |
+
+# Output
+The results are shown in a display window with corresponding annotations. The annotated file is saved in the same folder where the input images reside. The prediction text is written to a text file for use in analysis later. Each image file will have a corresponding predicted text file.
+
+* Itera
