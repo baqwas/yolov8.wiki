@@ -13,6 +13,13 @@ There are two helper functions in this exercise:
 The files for this exercise were adapted from the author's library. These files may be used under GNU License compliance. Of course, the user can use personal models that conform to the requirements of the exercise.
 
 ## Supported Models
+The tests were limited to the following YOLOv8 models:
+| Name    | Uses         | Role        |
+| :-------| :------------| :-----------|
+| yolov8s | smallest and fastest |     |
+| yolov8n | low-power (ARM, SBC, mobile) | smaller size, faster inference, reduced resources, moderate accuracy |
+| yolov8m | medium-size balancing speed & accuracy |       | yolov8  |
+| yolov8x | extra large for the highest accuracy |       |
 
 ## Processing
 
