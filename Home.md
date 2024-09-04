@@ -22,7 +22,7 @@ There are three sections in this repository:
 This [section](https://github.com/baqwas/yolov8/wiki/Basic-Exercises) is intended to provide, as the name suggests, basic Python scripts to help you get started with YOLOv8. The demonstration programs are limited to images and videos. The demonstration for images will use all JPEG files in a folder. The demonstration for video is focused on demonstrating additional properties of the **results** object from object detection algorithms.
 
 ## Solutions
-This section follows the footsteps of the Ultralytics documentation.
+This [section](https://github.com/baqwas/yolov8/wiki/Solutions) follows the footsteps of the Ultralytics documentation.
 
 ## Single Board Computers
 This section demonstrates some of the basic solutions running on:
