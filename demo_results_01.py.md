@@ -17,7 +17,6 @@ Only file names listed in the script will be processed for object detection as i
 * Instantiate a **results** object with the list of images
 * Iterate through the results generator for the following properties:
 
-|----------|-------------|
 | Property | Description |
 |----------|-------------|
 | boxes | Boxes object for bounding box outputs |
