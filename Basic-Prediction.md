@@ -2,6 +2,8 @@
 Thess exercises are from the Ultralytics documentation. The only changes are:
 
 * Retrieve all JPG files from a designated folder
+ - for image processing use only
+ - for video processing only a single file or source is used
 * Choose an inference engine
 
 ## Helper Functions
