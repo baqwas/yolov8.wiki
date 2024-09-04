@@ -1,6 +1,6 @@
 Before embarking on basic exercises, the development computer must be prepared to run the packages. This preliminary step is referred to as prerequisites:
 
-* [Prerequisites](https://github.com/baqwas/yolov8/wiki/Basic-Prediction)
+* [Prerequisites](https://github.com/baqwas/yolov8/wiki/Prerequisites)
 
 After the prerequisites have been fulfilled, here are some exercises that may be of interest to you:
 
