@@ -16,10 +16,10 @@ The files for this exercise were adapted from the author's library. These files 
 The tests were limited to the following YOLOv8 models:
 | Name    | Uses         | Role        |
 | :-------| :------------| :-----------|
-| yolov8s | smallest and fastest |     |
+| yolov8s | smallest and fastest |  lower accuracy, limited object detection, sensitivity to data variations   |
 | yolov8n | low-power (ARM, SBC, mobile) | smaller size, faster inference, reduced resources, moderate accuracy |
-| yolov8m | medium-size balancing speed & accuracy |       | yolov8  |
-| yolov8x | extra large for the highest accuracy |       |
+| yolov8m | medium-size balancing speed & accuracy | lower accuracy for small objects, computational resources higher  |
+| yolov8x | extra large for the highest accuracy | large model size, slower inference, higher computational costs |
 
 ## Processing
 
