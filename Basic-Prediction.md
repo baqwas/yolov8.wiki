@@ -1,5 +1,5 @@
 ## Introduction
-This exercise is from the Ultralytics documentation. The only changes are:
+Thess exercises are from the Ultralytics documentation. The only changes are:
 
 * Retrieve all JPG files from a designated folder
 * Choose an inference engine
@@ -21,6 +21,8 @@ The tests were limited to the following YOLOv8 models:
 | yolov8m | medium-size balancing speed & accuracy | lower accuracy for small objects, computational resources higher  |
 | yolov8x | extra large for the highest accuracy | large model size, slower inference, higher computational costs |
 
-## Processing
-
-## Results
+## Basic Scripts
+There are three basic scripts in this section. These scripts were adapted from the Ultralytics starter code for _predict.py_:
+- [demo_results_01.py]()
+- [demo_results_02.py]()
+- [demo_results_03.py]()
