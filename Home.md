@@ -2,18 +2,15 @@
 
 This repository contains examples from the Ultralytics [documentation](https://github.com/ultralytics/ultralytics/releases/tag/v8.2.0) to assist users with their self-paced learning exercises. While [YOLOv10](https://docs.ultralytics.com/models/yolov10/) and [YOLOv9](https://docs.ultralytics.com/models/yolov9/) are already available, it would be a good natural progression is experience with YOLOv8 is under the belt. 
 
-# yolov8
-
-## Introduction
-This repository has YOLOv8 Exercises (adapted from Ultralytics documentation). These exercises serve as supplementary tutorials for the ramp-up along the You Only Look Once (YOLO) learning curve. As you may have seen from the corresponding YouTube videos, the refinements in YOLO are continuous. This progress is accelerated by two key factors:
+These exercises serve as supplementary tutorials for the ramp-up along the You Only Look Once (YOLO) learning curve. As you may have seen from the corresponding YouTube videos, the refinements in YOLO are continuous. This progress is accelerated by two key factors:
 - Open Source dissemination of knowledge by Ultralytics
 - Worldwide research interest in advancing YOLO
 
 If you are interested in computer vision processing, you need to join the bandwagon on two fronts:
-- OpenCV knowledge
-- Ultralytics solutions
+- [OpenCV knowledge](https://learnopencv.com/)
+- [Ultralytics solutions](https://docs.ultralytics.com/solutions/)
 
-There will be a separate repository with fresh material on OpenCV. My previous attempts in publishing tutorials on OpenCV were feeble. Hopefully, in the coming months, the situation can be improved. But for now, here is an introductory journey on YOLOv8 while recognizing that YOLOv10 is now available! Time marches on.
+There will be a separate repository with fresh material on OpenCV. My previous attempts in publishing tutorials on OpenCV were feeble. Hopefully, in the coming months, the situation can be improved. But for now, here is an introductory journey on YOLOv8 while recognizing that YOLOv10 is now available. Time marches on!
 
 ## Basic Coverage
 There are three sections in this repository:
