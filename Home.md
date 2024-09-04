@@ -25,7 +25,7 @@ This [section](https://github.com/baqwas/yolov8/wiki/Basic-Exercises) is intende
 This [section](https://github.com/baqwas/yolov8/wiki/Solutions) follows the footsteps of the Ultralytics documentation.
 
 ## Single Board Computers
-This section demonstrates some of the basic solutions running on:
+This [section](https://github.com/baqwas/yolov8/wiki/Single-Board-Computers) demonstrates some of the basic solutions running on:
 - Raspberry Pi
   - Model 5
   - Model 4 (planned)
