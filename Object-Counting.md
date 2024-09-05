@@ -16,6 +16,18 @@ These operations are useful when processing a video file or a camera stream. The
 
 # Basics Tasks
 The basic steps are:
-* Install prerequisite packages
+- Install prerequisite packages
+- Assign input data sources
+- Prepare repository for results
 
-The two foundational ones are ul
+# Prerequisites
+
+# Input Data Sources
+
+# Results Repository
+
+# Summary
+
+# Next Steps
+
+# Appendices
