@@ -79,7 +79,7 @@ Here are some code snippets for counting by:
 ## Region
 The skeletal code for counting by regions is:
 
-`
+```
 import cv2
 import ultralytics
 
@@ -116,8 +116,9 @@ while True:
         break
 
 cap.release()
+
 cv2.destroyAllWindows()
-`
+```
 
 
 This code:
