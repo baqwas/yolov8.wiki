@@ -32,7 +32,7 @@ The results are shown in a display window with corresponding annotations. The an
 
 | Model | Image |
 |-------|-------|
-| original | [original]() |
+| original | [original](https://github.com/baqwas/yolov8/blob/main/basic/images/boats.jpg![boats - original](https://github.com/baqwas/yolov8/blob/main/basic/images/boats.jpg)) |
 | yolov8l | [yolov8l](https://github.com/baqwas/yolov8/blob/main/basic/images/boats_yolov8l_00.jpg) |
 | yolov8m | [yolov8m](https://github.com/baqwas/yolov8/blob/main/basic/images/boats_yolov8m_00.jpg) |
 | yolov8n | [yolov8n](https://github.com/baqwas/yolov8/blob/main/basic/images/boats_yolov8n_00.jpg) |
