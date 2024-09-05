@@ -77,43 +77,48 @@ The two key parameters are:
 Here are some code snippets for counting by:
 
 ## Region
-`import cv2`
-`import ultralytics`
+The skeletal code for counting by regions is:
 
-`# Load YOLOv8 model`
-`model = ultralytics.YOLO('yolov8n.pt')  # Replace 'yolov8n.pt' with your desired model`
+`
+import cv2
+import ultralytics
 
-`# Define the ROI (adjust coordinates as needed)`
-`roi_x1, roi_y1, roi_x2, roi_y2 = 100, 100, 500, 500`
+# Load YOLOv8 model
+model = ultralytics.YOLO('yolov8n.pt')  # Replace 'yolov8n.pt' with your desired model
 
-`# Open video file`
-`cap = cv2.VideoCapture('path/to/your/video.mp4')`
+# Define the ROI (adjust coordinates as needed)
+roi_x1, roi_y1, roi_x2, roi_y2 = 100, 100, 500, 500
 
-`while True:`
-    `ret, frame = cap.read()`
-    `if not ret:`
-        `break`
+# Open video file
+cap = cv2.VideoCapture('path/to/your/video.mp4')
 
-    `# Run YOLOv8 on the entire frame`
-    `results = model(frame)`
+while True:
+    ret, frame = cap.read()
+    if not ret:
+        break
 
-    `# Count objects within the ROI`
-    `object_count = 0`
-    `for box in results.xyxy:`
-        `x1, y1, x2, y2 = box`
-        `if x1 >= roi_x1 and y1 >= roi_y1 and x2 <= roi_x2 and y2 <= roi_y2:`
-            `object_count += 1`
+    # Run YOLOv8 on the entire frame
+    results = model(frame)
 
-    `# Draw ROI and display results`
-    `cv2.rectangle(frame, (roi_x1, roi_y1), (roi_x2, roi_y2), (0, 255, 0), 2)`
-    `cv2.putText(frame, f"Object Count: {object_count}", (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2)`
-    `cv2.imshow('Video', frame)`
+    # Count objects within the ROI
+    object_count = 0
+    for box in results.xyxy:
+        x1, y1, x2, y2 = box
+        if x1 >= roi_x1 and y1 >= roi_y1 and x2 <= roi_x2 and y2 <= roi_y2:
+            object_count += 1
 
-    `if cv2.waitKey(1) & 0xFF == ord('q'):`
-        `break`
+    # Draw ROI and display results
+    cv2.rectangle(frame, (roi_x1, roi_y1), (roi_x2, roi_y2), (0, 255, 0), 2)
+    cv2.putText(frame, f"Object Count: {object_count}", (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2)
+    cv2.imshow('Video', frame)
 
-`cap.release()`
-`cv2.destroyAllWindows()`
+    if cv2.waitKey(1) & 0xFF == ord('q'):
+        break
+
+cap.release()
+cv2.destroyAllWindows()
+`
+
 
 This code:
 - defines the ROI coordinates
