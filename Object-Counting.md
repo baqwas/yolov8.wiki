@@ -62,7 +62,11 @@ The two key parameters are:
 - model.track
 
 ## Object Counter
+The following table summarizes the parameters for the ObjectCounter entity:
 
+| Name | Type | Default | Description |
+|------|------|---------|-------------|
+| names | dict | None | Dictionary of classes names |
 
 ## model.track
 
