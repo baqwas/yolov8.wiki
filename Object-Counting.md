@@ -22,7 +22,32 @@ The basic steps are:
 
 # Prerequisites
 
+## Processing Options Considerations
+There are four types of counting planned in this exercise:
+- Count in region
+- Count in polygon
+- Count in line
+- Count by classes
+
+### Region
+
+### Polygon
+
+### Line
+
+### Classes
+
+
 # Input Data Sources
+The two key parameters are:
+- ObjectCounter
+- model.track
+
+## Object Counter
+
+
+## model.track
+
 
 # Results Repository
 
