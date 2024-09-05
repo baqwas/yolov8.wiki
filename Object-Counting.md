@@ -74,3 +74,50 @@ The two key parameters are:
 # Next Steps
 
 # Appendices
+Here are some code snippets for counting by:
+
+## Region
+`import cv2`
+`import ultralytics`
+
+`# Load YOLOv8 model`
+`model = ultralytics.YOLO('yolov8n.pt')  # Replace 'yolov8n.pt' with your desired model`
+
+`# Define the ROI (adjust coordinates as needed)`
+`roi_x1, roi_y1, roi_x2, roi_y2 = 100, 100, 500, 500`
+
+`# Open video file`
+`cap = cv2.VideoCapture('path/to/your/video.mp4')`
+
+`while True:`
+    `ret, frame = cap.read()`
+    `if not ret:`
+        `break`
+
+    `# Run YOLOv8 on the entire frame`
+    `results = model(frame)`
+
+    `# Count objects within the ROI`
+    `object_count = 0`
+    `for box in results.xyxy:`
+        `x1, y1, x2, y2 = box`
+        `if x1 >= roi_x1 and y1 >= roi_y1 and x2 <= roi_x2 and y2 <= roi_y2:`
+            `object_count += 1`
+
+    `# Draw ROI and display results`
+    `cv2.rectangle(frame, (roi_x1, roi_y1), (roi_x2, roi_y2), (0, 255, 0), 2)`
+    `cv2.putText(frame, f"Object Count: {object_count}", (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2)`
+    `cv2.imshow('Video', frame)`
+
+    `if cv2.waitKey(1) & 0xFF == ord('q'):`
+        `break`
+
+`cap.release()`
+`cv2.destroyAllWindows()`
+
+This code:
+- defines the ROI coordinates
+- runs YOLOv8 on each frame of the video and filters the detected objects based on their overlap with the ROI
+- displays the frame with the counted objects within the ROI
+
+The ROI coordinates and the chosen YOLOv8 model should be parametrically refine to suit the needs of the solution.
