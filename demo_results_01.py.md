@@ -28,4 +28,6 @@ Only file names listed in the script will be processed for object detection as i
 # Output
 The results are shown in a display window with corresponding annotations. The annotated file is saved in the same folder where the input images reside. The prediction text is written to a text file for use in analysis later. Each image file will have a corresponding predicted text file.
 
-* Itera
+## Image 1 - Boats
+
+
