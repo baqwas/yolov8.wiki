@@ -30,4 +30,24 @@ The results are shown in a display window with corresponding annotations. The an
 
 ## Image 1 - Boats
 
+| Model | Image |
+|-------|-------|
+| original | [original]() |
+| yolov8l | [yolov8l]() |
+| yolov8m | [yolov8m]() |
+| yolov8n | [yolov8n]() |
+| yolov8s | [yolov8s]() |
+| yolov8x | [yolov8x]() |
+
+## Image 2 - Temple
+
+| Model | Image |
+|-------|-------|
+| original | [original]() |
+| yolov8l | [yolov8l]() |
+| yolov8m | [yolov8m]() |
+| yolov8n | [yolov8n]() |
+| yolov8s | [yolov8s]() |
+| yolov8x | [yolov8x]() |
+
 
