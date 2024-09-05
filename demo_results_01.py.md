@@ -41,13 +41,13 @@ The results are shown in a display window with corresponding annotations. The an
 
 ## Image 2 - Temple
 
-| Model | Image |
-|-------|-------|
-| original | [original]() |
-| yolov8l | [yolov8l]() |
-| yolov8m | [yolov8m]() |
-| yolov8n | [yolov8n]() |
-| yolov8s | [yolov8s]() |
-| yolov8x | [yolov8x]() |
+| Model | Image | Predictions |
+|-------|-------|-------------|
+| original | [original]() | n/a |
+| yolov8l | [yolov8l]() | persons: 6 |
+| yolov8m | [yolov8m]() | persons: 6 |
+| yolov8n | [yolov8n]() | persons: 3 |
+| yolov8s | [yolov8s]() | persons: 4, chair: 1 |
+| yolov8x | [yolov8x]() | persons: 5 |
 
 
