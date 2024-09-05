@@ -30,6 +30,22 @@ There are four types of counting planned in this exercise:
 - Count by classes
 
 ### Region
+A typical workflow to count objects in a specific region using YOLOv8 are:
+- Define the region of interest (ROI):
+  - Determine the coordinates of the bounding box that defines the region to count objects
+  - The ROI definition can use:
+    - pixel coordinates (x1, y1, x2, y2) or
+    - a percentage of the image size
+
+- Run YOLOv8 on the entire image:
+  - Use YOLOv8 to detect objects in the entire image
+
+- Filter detections within the ROI:
+  - Iterate through the detected objects and check if their bounding boxes overlap with the ROI
+  - Count the objects whose bounding box intersects or is within the ROI
+
+- Display the count:
+  - Print or display the total count of objects within the ROI
 
 ### Polygon
 
