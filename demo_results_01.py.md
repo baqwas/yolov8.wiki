@@ -34,7 +34,7 @@ The results are shown in a display window with corresponding annotations. The an
 |-------|-------|-------------|
 | original | [original](https://github.com/baqwas/yolov8/blob/main/basic/images/boats.jpg) | n/a |
 | yolov8l | [yolov8l](https://github.com/baqwas/yolov8/blob/main/basic/images/boats_yolov8l_00.jpg) | none |
-| yolov8m | [yolov8m](https://github.com/baqwas/yolov8/blob/main/basic/images/boats_yolov8m_00.jpg) | none |
+| yolov8m | [yolov8m](https://github.com/baqwas/yolov8/blob/main/basic/images/boats_yolov8m_00.jpg) | boats: 2 |
 | yolov8n | [yolov8n](https://github.com/baqwas/yolov8/blob/main/basic/images/boats_yolov8n_00.jpg) | none |
 | yolov8s | [yolov8s](https://github.com/baqwas/yolov8/blob/main/basic/images/boats_yolov8n_00.jpg) | none |
 | yolov8x | [yolov8x](https://github.com/baqwas/yolov8/blob/main/basic/images/boats_yolov8x_00.jpg) | none |
