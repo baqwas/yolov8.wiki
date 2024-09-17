@@ -1,2 +1,17 @@
 This section follows the footsteps of the Ultralytics documentation. Here are the exercises currently being worked on actively:
 * [Object Counting](https://github.com/baqwas/yolov8/wiki/Object-Counting)
+ * [Counting in Regions]()
+* [Object Cropping](https://docs.ultralytics.com/guides/object-cropping/)
+* [Object Blurring](https://docs.ultralytics.com/guides/object-blurring/)
+* [Workouts Monitoring](https://docs.ultralytics.com/guides/workouts-monitoring/)
+* [Security Alarm System](https://docs.ultralytics.com/guides/region-counting/)
+* [Heatmaps](https://docs.ultralytics.com/guides/heatmaps/)
+* [Instance Segmentation](https://docs.ultralytics.com/guides/instance-segmentation-and-tracking/)
+* [VisionEye](https://docs.ultralytics.com/guides/vision-eye/)
+* [Speed Estimation](https://docs.ultralytics.com/guides/speed-estimation/)
+* [Distance Calculation](https://docs.ultralytics.com/guides/distance-calculation/)
+* [Queue Management](https://docs.ultralytics.com/guides/queue-management/)
+* [Parking Management](https://docs.ultralytics.com/guides/parking-management/)
+* [Analytics](https://docs.ultralytics.com/guides/analytics/)
+* [Live Inference](https://docs.ultralytics.com/guides/streamlit-live-inference/)
+
