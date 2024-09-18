@@ -57,6 +57,10 @@ There are four options to install the YOLOv8 package:
 * git clone
 * Docker
 
+The prerequisite packages are: pytz, py-cpuinfo, mpmath, urllib3, tzdata, typing-extensions, tqdm, sympy, six, pyyaml, pyparsing, psutil, pillow, packaging, numpy, networkx, MarkupSafe, kiwisolver, idna, fsspec, fonttools, filelock, cycler, charset-normalizer, certifi, scipy, requests, python-dateutil, opencv-python, jinja2, contourpy, torch, pandas, matplotlib, ultralytics-thop, torchvision, seaborn
+
+There is no need to install these packages ahead of time, since pip will install these to fulfil the prerequisite requirements.
+
 ## Leverate pip
 Using pip, or conda, ensures that [prerequisites](https://github.com/ultralytics/ultralytics/blob/main/pyproject.toml) are installed too. Furthermore, ensuring the appropriate matching versions of the prerequisites are installed instead of manually selecting the specific version numbers. Ultralytics provided the string [export] concatenated to the package name for the pip method. Unfortunately, this method resulting in an unusually deep recursive search for matching version numbers, and it was dropped in favor of the following command which is much simpler:
 
