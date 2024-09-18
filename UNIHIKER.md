@@ -30,7 +30,9 @@ Then create a directory:
 
 `conda activate myenv`
 
-## Install Prerequisite Package(s)
+# Install Package
+
+## Leverate pip
 
 `pip install ultralytics`
 
