@@ -36,9 +36,7 @@ Then create a directory:
 
 ## Validate Installation
 
-`
 python
 import ultralytics
 exit()
-`
 
