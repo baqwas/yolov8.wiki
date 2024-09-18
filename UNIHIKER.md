@@ -26,5 +26,9 @@ Then create a directory:
 
 `conda create -n yolov8 python=3.11`
 
+### Create a virtual environment
+
+`conda activate myenv`
+
 ## Install Prerequisite Package(s)
 
