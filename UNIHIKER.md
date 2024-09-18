@@ -48,7 +48,7 @@ Then create a directory:
 
 ### Create a virtual environment
 
-`conda activate myenv`
+`conda activate yolov8`
 
 # Install Package
 There are four options to install the YOLOv8 package:
