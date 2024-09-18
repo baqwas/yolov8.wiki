@@ -75,7 +75,7 @@ Using pip, or conda, ensures that [prerequisites](https://github.com/ultralytics
 # Basic Test
 The following script is adapted from the Ultralytics [website](https://docs.ultralytics.com/quickstart/#use-ultralytics-with-cli):
 
-`
+```
    from ultralytics import YOLO
 
    model = YOLO("yolov8n.yaml")                               # Create a new YOLO model from scratch
@@ -84,5 +84,5 @@ The following script is adapted from the Ultralytics [website](https://docs.ultr
    results = model.val()                                      # Evaluate the model's performance on the validation set
    results = model("https://ultralytics.com/images/bus.jpg")  # Perform object detection on an image using the model
    success = model.export(format="onnx")                      # Export the model to ONNX format
-`
+```
 
