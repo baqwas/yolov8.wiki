@@ -1,3 +1,10 @@
+# Introduction
+YOLOv8 can be invoked from different platforms. There is even an Android app too! For the limited purposes of development exercises, the following two methods are popular:
+* Python script
+* Command Line Interface (CLI)
+
+The Python script suits our introductory needs in a more flexible manner.
+
 # Folder Preparations
 It is prudent to create a virtual environment with its own sub-folder to develop and run Python scripts. This method insulates the rest of the platform from any detrimental effects ensuing from version conflicts with the packages. The first step in creating this virtual environment is to choose a virtual environment manager:
 * venv
@@ -31,8 +38,14 @@ Then create a directory:
 `conda activate myenv`
 
 # Install Package
+There are four options to install the YOLOv8 package:
+* pip
+* conda
+* git clone
+* Docker
 
 ## Leverate pip
+Using pip, like conda, ensures that prequisites are installed too. Furthermore, ensuring the appropriate matching versions of the prequisites are installed instead of manually selecting the specific version numbers. Ultralytics provided the string [export] concatenated to the package name for the pip method. Unfortunately, this method resulting in an unusually deep recursive search for matching version numbers and it was dropped in favor of the following command which is much simpler:
 
 `pip install ultralytics`
 
@@ -41,4 +54,6 @@ Then create a directory:
 python
 import ultralytics
 exit()
+
+# Basic Test
 
