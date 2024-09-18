@@ -5,7 +5,9 @@ YOLOv8 can be invoked from different platforms. There is even an Android app too
 
 The Python script suits our introductory needs in a more flexible manner. Here are the key steps in our introductory assessment of YOLOv8 for object detection:
 * Install ultralytics
-* Predict using images and videos
+* Predict using:
+  * images and
+  * videos
 * Use tasks for refined applications:
   * Segment
   * Classify
@@ -16,7 +18,7 @@ The Python script suits our introductory needs in a more flexible manner. Here a
 
 # Install ultralytics
 
-#3 Folder Preparations
+## Folder Preparations
 It is prudent to create a virtual environment with its own sub-folder to develop and run Python scripts. This method insulates the rest of the platform from any detrimental effects ensuing from version conflicts with the packages. The first step in creating this virtual environment is to choose a virtual environment manager:
 * venv
 * conda
@@ -62,9 +64,19 @@ Using pip, or conda, ensures that [prerequisites](https://github.com/ultralytics
 
 ## Validate Installation
 
-python
-import ultralytics
-exit()
+  python
+  import ultralytics
+  exit()
 
 # Basic Test
+The following script is adapted from the Ultralytics [website](https://docs.ultralytics.com/quickstart/#use-ultralytics-with-cli):
+
+`  from ultralytics import YOLO`
+
+  `model = YOLO("yolov8n.yaml")                               # Create a new YOLO model from scratch`
+  `model = YOLO("yolov8n.pt")                                 # Load a pretrained YOLO model (recommended for training)`
+  `results = model.train(data="coco8.yaml", epochs=3)         # Train the model using the 'coco8.yaml' dataset for 3 epochs`
+  `results = model.val()                                      # Evaluate the model's performance on the validation set`
+  `results = model("https://ultralytics.com/images/bus.jpg")  # Perform object detection on an image using the model`
+  `success = model.export(format="onnx")                      # Export the model to ONNX format`
 
