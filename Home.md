@@ -29,7 +29,7 @@ This [section](https://github.com/baqwas/yolov8/wiki/Single-Board-Computers) dem
 - Raspberry Pi
   - Model 5
   - Model 4 (planned)
-- DFRobot UNIHIKER
+- DFRobot [UNIHIKER](https://github.com/baqwas/yolov8/wiki/UNIHIKER)
 
 # Acknowledgment
 The basic codes in the repository were derived from Ultralytics documentation. The very minor modifications were to enable some _bells & whistles_ for users towards broader and general purpose use of the scripts.
