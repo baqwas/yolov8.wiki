@@ -32,3 +32,13 @@ Then create a directory:
 
 ## Install Prerequisite Package(s)
 
+`pip install ultralytics`
+
+## Validate Installation
+
+`
+python
+import ultralytics
+exit()
+`
+
