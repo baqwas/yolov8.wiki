@@ -44,7 +44,8 @@ The attributes for the **results** object are:
 | verbose() | str | Return log string for each task. |
 | save_txt() | None | Save predictions into a txt file. |
 | save_crop() | None | Save cropped predictions to save_dir/cls/file_name.jpg. |
-| tojson() | str | Convert the object to JSON format. |  
+| tojson() | str | Convert the object to JSON format. |
+  
 Here is an example of the **results** object:
 ```
 [ultralytics.engine.results.Results object with attributes:
