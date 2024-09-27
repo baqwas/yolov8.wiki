@@ -29,5 +29,5 @@ The supported models are:
 # Results
 
 # References
-[YOLOv8 Algorithm](https://yolov8.org/what-is-yolov8-algorithm/)
+[YOLOv8 Algorithm](https://yolov8.org/what-is-yolov8-algorithm/)  
 [Colab Tutorial](https://colab.research.google.com/github/ultralytics/ultralytics/blob/main/examples/tutorial.ipynb)
