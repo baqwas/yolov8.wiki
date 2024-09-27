@@ -1,6 +1,6 @@
 # Welcome to the yolov8 wiki!
 
-This repository contains examples from the Ultralytics [documentation](https://github.com/ultralytics/ultralytics/releases/tag/v8.2.0) to assist users with their self-paced learning exercises. While [YOLOv10](https://docs.ultralytics.com/models/yolov10/) and [YOLOv9](https://docs.ultralytics.com/models/yolov9/) are already available, it would be a good natural progression is experience with YOLOv8 is under the belt. 
+This repository contains examples from the Ultralytics [documentation](https://github.com/ultralytics/ultralytics/releases/tag/v8.2.0) to assist users with their self-paced learning exercises. While [YOLOv10](https://docs.ultralytics.com/models/yolov10/) and [YOLOv9](https://docs.ultralytics.com/models/yolov9/) are already available, it would be a good natural progression if experience with YOLOv8 is under the belt. 
 
 These exercises serve as supplementary tutorials for the ramp-up along the You Only Look Once (YOLO) learning curve. As you may have seen from the corresponding YouTube videos, the refinements in YOLO are continuous. This progress is accelerated by two key factors:
 - Open Source dissemination of knowledge by Ultralytics
