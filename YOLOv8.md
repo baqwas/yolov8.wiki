@@ -26,8 +26,26 @@ The Head uses the features extracted by the backbone network and neck architectu
 # Models
 The supported models are:
 
-# Results
 
+# Results
+The attributes for the **results** object are:
+
+| Method | Return Type | Description |
+|--------|-------------|-------------|
+| update() | None | Update the boxes, masks, and probs attributes of the Results object. |
+| cpu() | Results | Return a copy of the Results object with all tensors on CPU memory. |
+| numpy() | Results | Return a copy of the Results object with all tensors as numpy arrays. |
+| cuda() | Results | Return a copy of the Results object with all tensors on GPU memory. |
+| to() | Results | Return a copy of the Results object with tensors on the specified device and dtype. |
+| new() | Results | Return a new Results object with the same image, path, and names. |
+| plot() | numpy.ndarray | Plots the detection results. Returns a numpy array of the annotated image. |
+| show() | None | Show annotated results to screen. |
+| save() | None | Save annotated results to file. |
+| verbose() | str | Return log string for each task. |
+| save_txt() | None | Save predictions into a txt file. |
+| save_crop() | None | Save cropped predictions to save_dir/cls/file_name.jpg. |
+| tojson() | str | Convert the object to JSON format. |
+  
 # References
 [YOLOv8 Algorithm](https://yolov8.org/what-is-yolov8-algorithm/)  
 [Colab Tutorial](https://colab.research.google.com/github/ultralytics/ultralytics/blob/main/examples/tutorial.ipynb)
